@@ -1,5 +1,3 @@
-import java.sql.SQLOutput;
-
 public class Main {
     public static void main(String[] args) {
 
@@ -11,7 +9,7 @@ public class Main {
         System.out.println("==========ESTUDIANTE===========");
         System.out.println(myStudent);
 
-        Staff myStaff = new Staff("Sam", "Bogota", "Universidad Coope",400000);
+        Staff myStaff = new Staff("Sam", "Bogota", "Universidad Cooperativa de Colombia",400000);
         System.out.println("=============STAFF==============");
         System.out.println(myStaff);
     }
